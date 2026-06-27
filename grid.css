@@ -1,0 +1,183 @@
+#popup_contents div.input select {
+	border: 1px solid #cbd5e0;
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 9pt;
+	font-weight: 400;
+	padding: 6px 8px;
+	border-radius: 4px;
+	transition: all 0.2s ease;
+	background-color: #ffffff;
+}
+
+#popup_contents div.input select:hover {
+	border-color: #42a94d;
+	box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+
+#popup_contents div.input select:focus {
+	border-color: #42a94d;
+	box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.2);
+	outline: none;
+}
+
+#table_grid tr th {
+	background: linear-gradient(135deg, #42a94d 0%, #318c3a 100%);
+	border-color: #318c3a;
+	border-style: solid;
+	border-width: 1px 1px 1px 0;
+	color: #ffffff;
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 9pt;
+	font-weight: 700;
+	padding: 10px 12px;
+	text-shadow: 0 1px 2px rgba(0,0,0,0.2);
+	box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+	position: relative;
+}
+
+#table_grid tr td {
+	border-bottom: 1px solid #e2e8f0;
+	border-right: 1px solid #e2e8f0;
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 9pt;
+	padding: 8px 10px;
+	transition: all 0.2s ease;
+	background-color: #ffffff;
+}
+
+#table_grid tr:nth-child(even) td {
+	background-color: #f7fafc;
+}
+
+#table_grid tr:hover td {
+	background-color: #edf2f7;
+	box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+#table_grid tr:hover td.current {
+	background-color: #90d99f;
+}
+
+#table_grid span.check {
+	background: url(themes/default/images/objects.png) no-repeat;
+	background-position: -8px -249px;
+}
+
+#table_grid span.list {
+	background: url(themes/default/images/objects.png) no-repeat;
+	background-position: -8px -320px;
+}
+
+#table_grid form.cell_editor_form {
+	border-width: 0;
+}
+
+#table_grid tr td input.cell_editor {
+	border: 2px solid #42a94d;
+	box-shadow: 0 0 8px rgba(66, 153, 225, 0.4);
+	color: #2d3748;
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 10pt;
+	font-weight: 400;
+	padding: 4px 6px;
+	border-radius: 4px;
+	background-color: #ffffff;
+}
+
+#table_grid select.cell_combo {
+	border: 2px solid #42a94d;
+	box-shadow: 0 0 8px rgba(66, 153, 225, 0.4);
+	color: #2d3748;
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 10pt;
+	font-weight: 400;
+	padding: 4px 6px;
+	border-radius: 4px;
+	background-color: #ffffff;
+}
+
+#grid-messages {
+	color: #2f855a;
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 8pt;
+	font-weight: 700;
+	padding: 8px 12px;
+	background-color: #c6f6d5;
+	border-radius: 4px;
+	margin: 8px 0;
+	box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+#popup_contents .error {
+	background-color: #fee2e2;
+	border: 1px solid #fca5a5;
+	border-radius: 4px;
+	padding: 8px;
+	box-shadow: 0 2px 4px rgba(220, 38, 38, 0.1);
+}
+
+#table_grid td.current {
+	background-color: #bde8c5;
+	box-shadow: inset 0 0 0 2px #42a94d;
+}
+
+#grid-messages.error {
+	color: #c53030;
+	background-color: #fee2e2;
+}
+
+#popup_contents div.input option {
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 10pt;
+	font-weight: 400;
+	padding: 4px 8px;
+}
+
+#table_grid tr td span {
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 9pt;
+	color: #2d3748;
+}
+
+#dialog-list select {
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 9pt;
+	font-weight: 400;
+	padding: 6px 8px;
+	border: 1px solid #cbd5e0;
+	border-radius: 4px;
+	transition: all 0.2s ease;
+}
+
+#dialog-list select:hover {
+	border-color: #42a94d;
+	box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+
+#dialog-list select option {
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 9pt;
+	font-weight: 400;
+	padding: 4px 8px;
+}
+
+#dialog-list input[type=text] {
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 9pt;
+	font-weight: 400;
+	padding: 6px 8px;
+	border: 1px solid #cbd5e0;
+	border-radius: 4px;
+	transition: all 0.2s ease;
+}
+
+#dialog-list input[type=text]:hover {
+	border-color: #42a94d;
+	box-shadow: 0 2px 4px rgba(0,0,0,0.08);
+}
+
+#dialog-list input[type=text]:focus {
+	border-color: #42a94d;
+	box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.2);
+	outline: none;
+}

@@ -1,0 +1,371 @@
+.ui-layout-pane {
+	background: #fff;
+	border: 0;
+}
+
+.ui-layout-pane-center {
+	background: #fff;
+}
+
+#tab-history {
+	color: #000;
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 8pt;
+}
+
+#dblist {
+	background: transparent;
+	border: none;
+	color: #222;
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 10pt;
+	font-weight: 400;
+}
+
+#editToolbar {
+	background-color: #f5f8f9;
+	border: 1px solid #a8d4a8;
+	border-radius: 3px;
+	color: #000;
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 9pt;
+	font-weight: 400;
+}
+
+#inplace-text {
+	background-color: #d8f5dd;
+	border: 1px solid #a8d4a8;
+	border-radius: 3px;
+	color: #000;
+}
+
+#sql-history .dt {
+	color: green;
+}
+
+#main_header .title .main {
+	color: #009c16;
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 12px;
+	font-weight: 700;
+	text-shadow: 3px 3px 2px #ccc;
+}
+
+#main_header .title .version {
+	color: #fd36cb;
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 7pt;
+	font-weight: 700;
+}
+
+#main_header .info {
+	background: #fff;
+	color: #5e5e5e;
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 11px;
+	font-weight: 400;
+}
+
+#messageContainer div.note {
+	color: #f21;
+	font-weight: 700;
+}
+
+#pagingContainer a {
+	color: #363636;
+	font-weight: 700;
+}
+
+#pagingContainer span.page {
+	color: #aaa;
+	font-weight: 700;
+}
+
+#commandEditor,#commandEditor2,#commandEditor3 {
+	border: 0;
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 10pt;
+	font-weight: 400;
+}
+
+.heading1 {
+	background: #fcfdfd;
+	border-bottom: 1px solid #dcdcdc;
+	border-top: 1px solid #dcdcdc;
+	color: #2d7542;
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 8pt;
+	font-weight: 700;
+}
+
+.heading2 {
+	background: #d8f0d0;
+	border-bottom: 1px solid #2d7542;
+	color: #2d7542;
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 8pt;
+	font-weight: 700;
+}
+
+.label {
+	color: #000;
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 9pt;
+	font-weight: 700;
+}
+
+.hinfo {
+	background-color: #fefefe;
+}
+
+.info {
+	background: #fff;
+	color: #000;
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 9pt;
+	font-weight: 700;
+}
+
+div.code-editor {
+	border: 3px double #cfe5d0;
+}
+
+textarea.text-editor {
+	border: none;
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 9pt;
+}
+
+input[type=text],input[type=password] {
+	border: 1px solid #aaa;
+}
+
+hr {
+	color: #5ca639;
+}
+
+#loader {
+	background-color: #fff;
+	border: 1px solid #cfe5d0;
+}
+
+.CodeMirror-line-numbers {
+	background-color: #fff;
+	color: #aaa;
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 10pt;
+}
+
+a.btn {
+	color: green;
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 8pt;
+	font-weight: 700;
+}
+
+#editor_container,#editor_container2,#editor_container3 {
+	border: 1px solid #79c478;
+	border-top: 0;
+}
+
+#db_combo span {
+	color: #000;
+	font-weight: 700;
+}
+
+#object_list {
+	background: #fff;
+}
+
+#screen-wait div span {
+	color: #79c478;
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 10pt;
+	font-weight: 700;
+}
+
+#screen-wait div img {
+	border: 1px solid #42a742;
+}
+
+#taskbar .min-all {
+	background: url(themes/default/images/objects.png) no-repeat;
+	background-position: -5px -698px;
+}
+
+#dialog-text-editor #text-editor {
+	border: 5px solid #fff;
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 13px;
+}
+
+.CodeMirror-wrapping {
+	background-color: #fff;
+}
+
+.ui-tabs .ui-tabs-nav {
+	background: transparent;
+}
+
+.ui-layout-resizer:hover,.ui-data-resizer:hover {
+	background: #cfe5d0;
+}
+
+.ui-layout-resizer-south:hover {
+	background: #d8f5dd;
+}
+
+.ui-data-resizer-south:hover {
+	background: #cfe5d0;
+}
+
+.ui-layout-toggler-north-closed {
+	background-position: 0 1px;
+}
+
+.ui-layout-toggler-west-closed {
+	background-position: -4px 0;
+}
+
+.ui-data-toggler-south-closed {
+	background-position: 0 -4px;
+}
+
+.ui-layout-pane-center .ui-layout-content {
+	background: #fff;
+	border: 1px solid #79c478;
+	border-top: 0;
+}
+
+.ui-layout-toggler-north,.ui-layout-toggler-south,.ui-data-toggler-north,.ui-data-toggler-south {
+	background-image: url(themes/default/images/sizerv.gif);
+	background-repeat: no-repeat;
+}
+
+.ui-layout-toggler-east,.ui-layout-toggler-west,.ui-data-toggler-east,.ui-data-toggler-west {
+	background-image: url(themes/default/images/sizerh.gif);
+	background-repeat: no-repeat;
+}
+
+#sql-history tr:hover {
+	background: #d8f5dd;
+}
+
+#sql-history .hst {
+	color: #2d7542;
+}
+
+#main_header .server {
+	color: #42a742;
+	font-weight: 700;
+}
+
+div#popup_contents .ui-widget-content {
+	border: none;
+}
+
+input.blur {
+	color: #777;
+}
+
+* {
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 8pt;
+	font-weight: 400;
+}
+
+.header {
+	font-weight: 700;
+}
+
+.footer {
+	font-weight: 700;
+}
+
+#dblist option {
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 10pt;
+	font-weight: 400;
+}
+
+#editToolbar .tb-header {
+	font-weight: 700;
+}
+
+#inplace-text textarea {
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 9pt;
+	font-weight: 400;
+}
+
+#sql-history tr td {
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 9pt;
+}
+
+div.sql-text {
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 10pt;
+}
+
+#main_header .updates {
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 12px;
+	font-weight: 400;
+}
+
+#pagingContainer select {
+	font-weight: 700;
+}
+
+.cm-s-default span {
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 10pt;
+}
+
+div#rec_pager {
+	font-weight: 700;
+}
+
+#object-filter-text {
+	font-size: 10pt;
+}
+
+div#popup_buttons select {
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 10pt;
+}
+
+div#popup_buttons select option {
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 10pt;
+	font-weight: 400;
+}
+
+#editToolbar .fname,#editToolbar .ftype {
+	font-weight: 700;
+}
+
+b {
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 9pt;
+	font-weight: 700;
+}
+
+span.webdings {
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+}
+
+pre.blob {
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 9pt;
+}
+
+textarea.blobeditor {
+	font-family: sans-serif, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+	font-size: 9pt;
+}
+
+div#rec_pager div.numrec {
+	font-weight: 700;
+}
